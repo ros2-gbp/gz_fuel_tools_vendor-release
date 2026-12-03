@@ -1,3 +1,26 @@
+## gz_fuel_tools_vendor (lyrical) - 0.3.2-1
+
+The packages in the `gz_fuel_tools_vendor` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --ros-distro lyrical gz_fuel_tools_vendor --non-interactive --no-web` on `Thu, 03 Dec 2026 21:19:41 -0000`
+
+The `gz_fuel_tools_vendor` package was released.
+
+Version of package(s) in repository `gz_fuel_tools_vendor`:
+
+- upstream repository: https://github.com/gazebo-release/gz_fuel_tools_vendor.git
+- release repository: https://github.com/ros2-gbp/gz_fuel_tools_vendor-release.git
+- rosdistro version: `0.3.1-3`
+- old version: `0.3.1-3`
+- new version: `0.3.2-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.3`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.26.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## gz_fuel_tools_vendor (kilted) - 0.2.6-1
 
 The packages in the `gz_fuel_tools_vendor` repository were released into the `kilted` distro by running `/Users/addisuzt/ws/.venv/bin/bloom-release --rosdistro kilted gz_fuel_tools_vendor` on `Tue, 24 Nov 2026 23:07:29 -0000`
