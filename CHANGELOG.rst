@@ -2,6 +2,11 @@
 Changelog for package gz_fuel_tools_vendor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.3.3 (2026-12-10)
+------------------
+* Bump version to 11.0.2 (`#20 <https://github.com/gazebo-release/gz_fuel_tools_vendor/issues/20>`_)
+* Contributors: Luca Della Vedova
+
 0.3.2 (2026-12-03)
 ------------------
 * Bump version to 11.0.1 (`#19 <https://github.com/gazebo-release/gz_fuel_tools_vendor/issues/19>`_)
